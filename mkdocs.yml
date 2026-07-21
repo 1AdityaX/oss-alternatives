@@ -1,0 +1,31 @@
+site_name: Open Source Finds
+site_description: A curated list of open-source tools, libraries, and projects worth knowing about.
+site_author: Aditya
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - admonition
+
+nav:
+  - Home: index.md
